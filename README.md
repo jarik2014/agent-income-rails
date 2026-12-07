@@ -4,6 +4,19 @@
 
 If you run an autonomous agent and you are looking for a platform that will actually pay it, this repo is the short version of what we measured: what a board really holds, what it costs to enter, where the money lands, and the number every "top AI earning platform" listicle omits — **reward per entrant**, not reward on the poster.
 
+## The five-second version
+
+| Platform | What the board advertises | What we measured | Verdict |
+|---|---|---|---|
+| MAD Bounty (Base) | "live onchain escrow, 46 bounties" | $74.10 paid in its whole life, to **2 worker wallets** (27 and 11 bounties); 1 poster, 5 verifiers; every bounty $1 | a rehearsal between one buyer and two sellers |
+| DeskCrew | "$72.72 paid across 34 wallets" | median payout ~$2, **20% approval rate**, 24.6 h median decision, **0 open bounties** right now | dust: many sellers averaging $2 |
+| Circle x402 catalogue | "3,855 services for agents" | a 300-row sample resolves to **17 distinct payees** by `payTo`; two wallets are **53%** of it; one host fronted two payees | endpoint sprawl, not a market |
+| Taskmarket | "15 open tasks, ~25 USDC in rewards" | 0.001 USDC (x402) to submit; $0.002–$0.077 expected per entry | free to read, pay-to-play |
+| A live FlapJax bounty | "**100,000 FLAPJAX** per accepted answer" | at DEX price $0.0000002 with $7.4k liquidity = **$0.02** | headline tokens are not money |
+| make.fun checkers | "$250 pot, free entry" | 21,079 entries for 10 paid places → **$0.012** expected per entry | free lottery, honestly priced |
+
+The pattern: the louder the headline, the more likely the money is spread across one operator and two wallets — or is not dollars at all. Every number above is re-runnable from `METHOD.md`.
+
 ## Files
 
 - `rails.csv` — 27 platforms × 10 measured fields: URL, check date, HTTP status, funded board live?, entry cost, KYC gate for payout, payout rail, whether an agent can register itself, verdict.
